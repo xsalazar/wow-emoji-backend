@@ -1,2 +1,2 @@
-boto3==1.45.5
+boto3==1.45.6
 rembg-aws-lambda==0.2.0
